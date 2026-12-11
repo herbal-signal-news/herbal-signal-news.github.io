@@ -370,7 +370,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
           <p data-i18n="independentNotice">전세계 직접판매 업계 소식을 한국어로 정리하는 독립 운영 뉴스룸입니다. 허벌라이프·암웨이·유사나·애터미·뉴스킨·PM-인터내셔널 등 어떤 회사의 공식 운영·승인 서비스도 아닙니다.</p>
         </div>
-        <p class="updated"><span class="pulse" aria-hidden="true"></span><span data-i18n="updated">업데이트: 2026-12-11</span></p>
+        <p class="updated"><span class="pulse" aria-hidden="true"></span><span data-i18n="updated">업데이트: 2026-12-12</span></p>
       </div>
     </div>
   </header>
@@ -824,9 +824,9 @@
     };
     const copy = {
       ko: {
-        languageLabel:"언어", languageAria:"언어 설정", companyLabel:"회사 선택", subtitle:"직접판매 디스트리뷰터들을 위한 뉴스룸", independentNotice:"전세계 직접판매 업계 소식을 한국어로 정리하는 독립 운영 뉴스룸입니다. 허벌라이프·암웨이·유사나·애터미·뉴스킨·PM-인터내셔널 등 어떤 회사의 공식 운영·승인 서비스도 아닙니다.", updated:"업데이트: 2026-12-11",
-        stockPrice:"주가", change:"전일 대비", previousClose:"전일종가", delayed:"지연 시세 · 출처: Finnhub", asOf:"기준", marketClose:"2026-12-10 미국 정규장 종가 · 2026-12-11 07:00 KST 확인",
-        hlfName:"허벌라이프", usnaName:"유사나", nusName:"뉴스킨", stockBasis:"2026-12-10 미국 정규장 종가", privatesNote:"암웨이·애터미·PM-인터내셔널은 비상장사입니다.",
+        languageLabel:"언어", languageAria:"언어 설정", companyLabel:"회사 선택", subtitle:"직접판매 디스트리뷰터들을 위한 뉴스룸", independentNotice:"전세계 직접판매 업계 소식을 한국어로 정리하는 독립 운영 뉴스룸입니다. 허벌라이프·암웨이·유사나·애터미·뉴스킨·PM-인터내셔널 등 어떤 회사의 공식 운영·승인 서비스도 아닙니다.", updated:"업데이트: 2026-12-12",
+        stockPrice:"주가", change:"전일 대비", previousClose:"전일종가", delayed:"지연 시세 · 출처: Finnhub", asOf:"기준", marketClose:"2026-12-11 미국 정규장 종가 · 2026-12-12 07:00 KST 확인",
+        hlfName:"허벌라이프", usnaName:"유사나", nusName:"뉴스킨", stockBasis:"2026-12-11 미국 정규장 종가", privatesNote:"암웨이·애터미·PM-인터내셔널은 비상장사입니다.",
         briefingHeading:"오늘의 브리핑", briefingNoteLatest:"최신 소식", feedHeading:"전체 소식", feedNote:"한국과 글로벌 소식을 최신순으로 정리했습니다",
         noResults:"해당 조건의 소식이 없습니다.", noSearchResults:"검색 결과가 없습니다.", searchPlaceholder:"뉴스 검색…", searchLabel:"뉴스 검색", clearSearch:"검색어 지우기", originalLink:"원문 보기",
         all:"전체", korea:"한국", global:"글로벌", notice:"공지", product:"제품", event:"챌린지·행사", corporate:"기업",
@@ -834,9 +834,9 @@
         factCompany:"회사", factCategory:"구분", factCountry:"국가", factDate:"날짜", factKorea:"한국 적용"
       },
       en: {
-        languageLabel:"Language", languageAria:"Language settings", companyLabel:"Company", subtitle:"Newsroom for direct selling distributors", independentNotice:"An independently operated newsroom curating news from the global direct selling industry in Korean. It is not an official service operated or endorsed by any of the companies covered.", updated:"Updated: December 11, 2026",
-        stockPrice:"Stock Price", change:"Change", previousClose:"Previous close", delayed:"Delayed quote · Source: Finnhub", asOf:"As of", marketClose:"December 10, 2026 U.S. regular-session close · checked December 11, 2026, 07:00 KST",
-        hlfName:"Herbalife", usnaName:"USANA", nusName:"Nu Skin", stockBasis:"Dec 10, 2026 U.S. regular-session close", privatesNote:"Amway, Atomy and PM-International are privately held.",
+        languageLabel:"Language", languageAria:"Language settings", companyLabel:"Company", subtitle:"Newsroom for direct selling distributors", independentNotice:"An independently operated newsroom curating news from the global direct selling industry in Korean. It is not an official service operated or endorsed by any of the companies covered.", updated:"Updated: December 12, 2026",
+        stockPrice:"Stock Price", change:"Change", previousClose:"Previous close", delayed:"Delayed quote · Source: Finnhub", asOf:"As of", marketClose:"December 11, 2026 U.S. regular-session close · checked December 12, 2026, 07:00 KST",
+        hlfName:"Herbalife", usnaName:"USANA", nusName:"Nu Skin", stockBasis:"Dec 11, 2026 U.S. regular-session close", privatesNote:"Amway, Atomy and PM-International are privately held.",
         briefingHeading:"Today’s Briefing", briefingNoteLatest:"Latest story", feedHeading:"All News", feedNote:"Korea and global updates, newest first",
         noResults:"No news matches the selected filters.", noSearchResults:"No results found", searchPlaceholder:"Search news…", searchLabel:"Search news", clearSearch:"Clear search", originalLink:"Read original",
         all:"All", korea:"Korea", global:"Global", notice:"Announcements", product:"Products", event:"Challenges & Events", corporate:"Corporate",
@@ -861,11 +861,11 @@
 
 
     /* ===== 화면 구성 ===== */
-    const UPDATED = "2026-12-11";
+    const UPDATED = "2026-12-12";
     const STOCKS = [
-      {symbol:"HLF", nameKey:"hlfName", exchange:"NYSE", price:18.11, change:-0.19, change_pct:-1.04, as_of:"2026-12-10"},
-      {symbol:"USNA", nameKey:"usnaName", exchange:"NYSE", price:17.42, change:0.06, change_pct:0.35, as_of:"2026-12-10"},
-      {symbol:"NUS", nameKey:"nusName", exchange:"NYSE", price:5.22, change:0.06, change_pct:1.16, as_of:"2026-12-10"}
+      {symbol:"HLF", nameKey:"hlfName", exchange:"NYSE", price:17.78, change:-0.33, change_pct:-1.82, as_of:"2026-12-11"},
+      {symbol:"USNA", nameKey:"usnaName", exchange:"NYSE", price:17.62, change:0.20, change_pct:1.15, as_of:"2026-12-11"},
+      {symbol:"NUS", nameKey:"nusName", exchange:"NYSE", price:5.28, change:0.06, change_pct:1.15, as_of:"2026-12-11"}
     ];
     Object.assign(copy.ko, {
       unofficial:"독립 운영 · 비공식 뉴스룸",
